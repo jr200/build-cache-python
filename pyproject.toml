@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "build-cache-python"
+version = "0.1.0"
+description = ""
+authors = ["jr200 <jayshan+git@gmail.com>"]
+readme = "README.md"
+packages = [
+    { include = "build_cache_python", from="src" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<4.0"
+polars-h3 = "0.6.1"
+scandir-rs = "2.8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
